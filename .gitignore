@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ML artifacts & local DB
+models/
+data/
+*.db
+*.sqlite3
