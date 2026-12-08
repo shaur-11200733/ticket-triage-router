@@ -1,0 +1,4 @@
+# Stage 1: Data & Classical ML
+datasets
+pandas
+scikit-learn

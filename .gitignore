@@ -227,3 +227,6 @@ models/
 data/
 *.db
 *.sqlite3
+
+# Personal
+STUDY_NOTES.md
